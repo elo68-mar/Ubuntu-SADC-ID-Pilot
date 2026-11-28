@@ -1,0 +1,9 @@
+{
+  "name": "ubuntu-sadc-id-training-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline synthetic SADC country-pair training demo",
+  "scripts": {
+    "test": "node --test"
+  }
+}
